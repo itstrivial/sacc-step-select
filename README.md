@@ -9,7 +9,7 @@ installation. The R packages `lme4`, `lmerTest`, and `emmeans` are
 also required. R must be available to the Python process before
 opening the notebook.
 
-## Code for *Self-crossing avoidance as a visual search strategy*:
+## Paper Results Replication
 https://arxiv.org/abs/2508.18404
 
 The Jupyter notebook `Paper1.ipynb` generates all figures and results in the paper. 
